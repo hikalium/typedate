@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Date Key Input",
+  "version": "1.0",
+  "description": "Clicks the extension icon to insert the current date and time as a key input.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
